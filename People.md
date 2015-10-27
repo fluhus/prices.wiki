@@ -1,4 +1,4 @@
-# People Involved in the Project
+## People Involved in the Project
 
 * [Prof. Sara Cohen](http://www.cs.huji.ac.il/~sara/)
 * [Amit Lavon](mailto:israeli-supermarket-prices-users@googlegroups.com) (main contact for researchers within HUJI, and for technical questions regarding the database)
